@@ -1,0 +1,15 @@
+div{ 
+        text-align:center;
+        color:aqua;
+        text-tranform:uppercase;
+}
+    h1{
+        text-align:center;
+        color:yellow;
+        text-transform:lowercase;
+    }
+    *{
+        text-align:center;
+        color:rgb(0, 17, 255);
+        text-transform:lowercase;
+    }
